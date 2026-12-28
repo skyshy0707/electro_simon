@@ -1,0 +1,6 @@
+asyncpg==0.31.0
+atproto==0.0.69
+fastapi==0.141.1
+google_auth_oauthlib==1.6.0
+mistralai==2.8.0
+sqlalchemy==2.1.10

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 215" width="110" height="215" fill="none">
+  <!-- Outer Omnitool silhouette (white stroke with beveled corners and tapered handle) -->
+  <path
+    d="M 24 8 H 86 L 102 24 V 74 L 91 90 V 196 C 91 201 87 204 82 204 C 66 202 44 202 28 204 C 23 204 19 201 19 196 V 90 L 8 74 V 24 Z"
+    stroke="currentColor"
+    stroke-width="6.5"
+    stroke-linejoin="miter"
+    stroke-miterlimit="4"
+  />
+  <!-- Upper rectangular screen frame -->
+  <rect
+    x="26"
+    y="24"
+    width="58"
+    height="44"
+    rx="3"
+    stroke="currentColor"
+    stroke-width="5.5"
+  />
+  <!-- Inner handle diagonal and vertical divider lines -->
+  <path
+    d="M 21 89 H 39 L 61 124 V 195 H 41 V 130 L 21 98"
+    stroke="currentColor"
+    stroke-width="5"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M 89 89 H 55 L 74 119 V 195 H 89"
+    stroke="currentColor"
+    stroke-width="5"
+    stroke-linejoin="miter"
+  />
+</svg>
